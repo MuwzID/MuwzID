@@ -1,25 +1,36 @@
-# Hi there, I'm Habib MZ! 👋
+<div align="center">
+  <!-- Banner Waving Gradient -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Habib%20MZ&fontSize=70&animation=fadeIn" alt="Header" />
 
-I'm an Informatics Engineering student passionate about web development, AI automation, and building impactful digital solutions. 
+  <!-- Animasi Mengetik -->
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38B2AC&center=true&vCenter=true&width=500&lines=Informatics+Engineering+Student;Frontend+Web+Developer;Cinematographer;IoT+Enthusiast" alt="Typing SVG" /></a>
+</div>
+
+---
 
 ### 👨‍💻 About Me
-- 🎓 Currently studying Informatics Engineering at Universitas Muhammadiyah Purwokerto.
-- 💻 Building web interfaces and exploring algorithmic problem-solving.
-- 🎥 Exploring cinematography and video editing in my spare time.
-- 🌱 Currently deep-diving into **React**, **Tailwind CSS**, and **IoT** integrations.
-- ⚡ Fun fact: I love crafting custom lo-fi instrumental beats!
+- 🎓 Informatics Engineering student at Universitas Muhammadiyah Purwokerto.
+- 💻 Currently building the official website for HMTI and a digital service portal for Desa Kalibagor.
+- 🎥 Passionate about video production and recently won 2nd place for the short film "Emak" at KSEI YIF 5.0.
+- 🌱 Deep-diving into **React**, **Tailwind CSS**, and exploring **IoT** with ESP32.
+- 🎵 Fun fact: When not coding, I'm probably producing custom lo-fi instrumental beats or editing videos in CapCut.
+
+<div align="center">
 
 ### 🛠️ Tech Stack & Tools
-**Languages & Frameworks:**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Databases & Tools:**
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
+  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
+  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
+  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" />
+</p>
 
 ### 📈 GitHub Stats
-![Habib's GitHub stats](https://github-readme-stats.vercel.app/api?username=MuwzID&show_icons=true&theme=radical)
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=MuwzID&show_icons=true&theme=tokyonight" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuwzID&layout=compact&theme=tokyonight" height="160" />
+</p>
+
+</div>
