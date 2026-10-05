@@ -1,9 +1,9 @@
 <div align="center">
   <!-- Banner Waving Gradient -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Habib%20MZ&fontSize=70&animation=fadeIn" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Habiburrahim%20Mu'awwadz&fontSize=45&animation=fadeIn" alt="Header" />
 
   <!-- Animasi Mengetik -->
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38B2AC&center=true&vCenter=true&width=500&lines=Informatics+Engineering+Student;Frontend+Web+Developer;Cinematographer;IoT+Enthusiast" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38B2AC&center=true&vCenter=true&width=600&lines=Informatics+Engineering+Student;Frontend+Web+Developer;Cinematographer;IoT+Enthusiast" alt="Typing SVG" /></a>
 </div>
 
 ---
