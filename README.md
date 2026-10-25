@@ -11,8 +11,8 @@
 ### 👨‍💻 About Me
 - 🎓 Informatics Engineering student at Universitas Muhammadiyah Purwokerto.
 - 💻 Currently building the official website for HMTI and a digital service portal for Desa Kalibagor.
-- 🎥 Passionate about video production and recently won 2nd place for the short film "Emak" at KSEI YIF 5.0.
-- 🌱 Deep-diving into **React**, **Tailwind CSS**, and exploring **IoT** with ESP32.
+- 🎥 Passionate about video creative and recently won 2nd place at KSEI YIF 5.0.
+- 🌱 Deep-diving into **React**, **Tailwind CSS**, and exploring **IoT**.
 - 🎵 Fun fact: When not coding, I'm probably producing custom lo-fi instrumental beats or editing videos in CapCut.
 
 <div align="center">
